@@ -1,0 +1,12 @@
+# Terraform - Ignorar carpetas de proveedores y ejecutables
+.terraform/
+*.exe
+*.zip
+
+# Terraform - Ignorar archivos de estado (tienen datos sensibles y cambian constantemente)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Archivos de respuesta locales o temporales
+response.json
